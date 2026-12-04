@@ -7,8 +7,8 @@ Uma API REST simples de autenticação desenvolvida com **Python e Flask**, com 
 - Python
 - Flask
 - Flask-Login
-- Flask-SQLAlchemy (se utilizado)
-- SQLite (se utilizado)
+- Flask-SQLAlchemy
+- SQLite
 
 ## Funcionalidades
 
