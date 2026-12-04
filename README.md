@@ -12,11 +12,11 @@ Uma API REST simples de autenticação desenvolvida com **Python e Flask**, com 
 
 ## Funcionalidades
 
-- [ ] Cadastro de usuários
-- [ ] Login
-- [ ] Logout
-- [ ] Autenticação de usuários
-- [ ] Rotas protegidas
+- [x] Cadastro de usuários
+- [x] Login
+- [x] Logout
+- [x] Autenticação de usuários
+- [x] Rotas protegidas
 
 ## Como executar o projeto
 
